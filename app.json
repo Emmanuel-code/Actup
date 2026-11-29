@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#17102B",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.septnova.actup",
+      "permissions": [
+        "com.android.vending.BILLING"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "description": "Act Up is the party charades game: phone on your forehead, friends act it out, shout the word in 60 seconds — with word decks from everywhere and AI decks on any topic.",
+    "extra": {
+      "eas": {
+        "projectId": "YOUR-EAS-PROJECT-ID"
+      }
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.septnova.actup",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Act Up needs the microphone to hear your guesses during a round.",
+        "NSSpeechRecognitionUsageDescription": "Act Up listens for your spoken guesses so it can celebrate when you get the word right."
+      },
+      "supportsTablet": true
+    },
+    "name": "Act Up",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Act Up needs the microphone to hear your guesses during a round.",
+          "speechRecognitionPermission": "Act Up listens for your spoken guesses so it can celebrate when you get the word right."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "android": {
+            "image": "./assets/splash-icon.png",
+            "resizeMode": "contain"
+          },
+          "backgroundColor": "#17102B",
+          "enableFullScreenImage_legacy": true,
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "cover"
+        }
+      ],
+      "expo-sharing"
+    ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "scheme": "actup",
+    "slug": "act-up",
+    "updates": {
+      "url": "https://u.expo.dev/YOUR-EAS-PROJECT-ID"
+    },
+    "userInterfaceStyle": "dark",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
